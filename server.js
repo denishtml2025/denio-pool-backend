@@ -1,4 +1,4 @@
-const cyberRouter = createCyberRouter;
+const cyberRoutes = require("./cyber-routes");
 
 const cyberApi = cyberRouter;
 
